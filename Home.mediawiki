@@ -1,1 +1,2 @@
-n
+== Internet Wiki ==
+The Internet Wiki is used for various purposes such as being a API docs, and creating the front for some front end services for Project Destiny. We also put any other sub-projects into here.
